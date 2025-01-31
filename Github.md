@@ -34,3 +34,38 @@ To illustrate, I'm a developer, my Ckey: Rinary, I'm adding crawl mechanics. I'm
  - the author is listed after :cl:
 2. List of editings:
  - A list of changes should always contain - at the beginning to indicate that it is a list, followed by a space for the type of change, a colon and a description. Always start the description with Fixed, Added, Removed, Changed, so that the person can clearly understand what has been changed.
+
+# Licences
+
+## About 
+
+Licenses in code, like licenses in other cases, are designed to protect the copyright of a particular developer(s). In this table of contents we will look at examples of licenses. What they are and their disadvantages.
+
+## Types
+
+Licenses have so-called “types”, nobody talks about them anywhere, as there is no such term in general. But I think it is worth noting the fact that physically they exist. Here is an example:
+We have an MIT license protecting code and a CC-BY-SA 3.0 license designed to protect assets. code cannot be under CC-BY-SA 3.0, and assets cannot be under MIT.
+
+## Examples(Code)
+
+1. MIT
+ - is a very popular and free license, it allows to use, modify and distribute software with minimal restrictions (copyright preservation is required).
+2. AGPL
+ - extended version of the GPL, requires publication of the source code even if the software is used over a network. Designed to corrupt your code(Simply put, using the AGPL, all other projects with the AGPL can take your code, and you can take their code. One of the worst licenses ever)
+3. MPL
+ - hybrid license, allows mixing open and closed code, but requires that changes to the licensed code remain open source.
+4. CLA
+ - Licence-agreement that governs the transfer of code rights between a developer and a project (e.g., in large open-source projects).
+
+## Examples(Assets)
+
+No emphasis will be placed on these licenses. All of them allow to take assets for some conditions. It is best to understand this topic using already existing information on the Internet.
+
+1. CC-BY 3.0
+2. CC-BY 4.0
+3. CC-BY-SA 3.0
+4. CC-BY-SA 4.0
+5. CC-BY-NC 3.0
+6. CC-BY-NC 4.0
+7. CC-BY-NC-SA 3.0
+8. CC-BY-NC-SA 4.0
