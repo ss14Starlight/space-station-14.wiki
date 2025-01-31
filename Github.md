@@ -80,7 +80,7 @@ Git is software designed to manage versions of code. All you need to know is tha
 
 The first thing to note is that when working with Git, it's best to use the Git interface, as it's easier and faster to work with it that way.
 
-## Examples
+### Examples
 
 1. Fork
 2. Github desktop
