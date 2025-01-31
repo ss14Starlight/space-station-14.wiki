@@ -69,3 +69,35 @@ No emphasis will be placed on these licenses. All of them allow to take assets f
 6. CC-BY-NC 4.0
 7. CC-BY-NC-SA 3.0
 8. CC-BY-NC-SA 4.0
+
+# Git
+
+Git is software designed to manage versions of code. All you need to know is that every repository, every copy on your computer, is unique. In this table of contents, we will look at some basic tips for using Git, to be more precise:
+1. interface variations
+2. basic commands or actions that are useful in your work.
+
+## Interface variations
+
+The first thing to note is that when working with Git, it's best to use the Git interface, as it's easier and faster to work with it that way.
+
+## Examples
+
+1. Fork
+2. Github desktop
+3. GitKraken
+4. SourceTree
+
+## Basic Commands
+
+1. Git clone
+2. Git pull
+3. Git push
+4. Git add
+5. Git commit
+6. Git apply
+7. Git merge
+8. Git checkout
+9. Git branch
+10. Git rebase
+11. Git cherry-pick
+12. Git reset
