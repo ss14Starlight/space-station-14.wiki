@@ -82,6 +82,7 @@ The first thing to note is that when working with Git, it's best to use the Git 
 
 ### Examples
 
+0. SmartGit
 1. Fork
 2. Github desktop
 3. GitKraken
