@@ -35,7 +35,7 @@ To illustrate, I'm a developer, my Ckey: Rinary, I'm adding crawl mechanics. I'm
 2. List of editings:
  - A list of changes should always contain - at the beginning to indicate that it is a list, followed by a space for the type of change, a colon and a description. Always start the description with Fixed, Added, Removed, Changed, so that the person can clearly understand what has been changed.
 
-Basic criteries for PR design and content
+## Basic criteries for PR design and content
 
 1. The PR description should fully describe the essence.
 2. PR should correspond to the structure of files, code, so that there is no confusion.
