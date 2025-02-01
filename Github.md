@@ -35,6 +35,14 @@ To illustrate, I'm a developer, my Ckey: Rinary, I'm adding crawl mechanics. I'm
 2. List of editings:
  - A list of changes should always contain - at the beginning to indicate that it is a list, followed by a space for the type of change, a colon and a description. Always start the description with Fixed, Added, Removed, Changed, so that the person can clearly understand what has been changed.
 
+Basic criteries for PR design and content
+
+1. The PR description should fully describe the essence.
+2. PR should correspond to the structure of files, code, so that there is no confusion.
+ - Explanation: The Listing prototype, should be located in the Catalog/some_catalog.yml folder
+ - Explanation: Prototypes of objects, mobs and structures should be in their Entities/objects, mobs and structures folders respectively
+3. Common sense, we would like to point out that this paragraph is added here to note that PR's made for the sake of “fun” will be rejected or considered with the same intention. Your PR should be designed seriously and make changes that are really necessary for the project you are doing the PR for.
+
 # Licences
 
 ## About 
