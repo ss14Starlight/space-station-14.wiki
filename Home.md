@@ -4,4 +4,4 @@ This wiki, created to describe the work with the Space Station 14, Starlight cri
 
 ## Main pages
 
-Github - Description of working with Github, how to make PR , what licenses are available, criteries for making PR or Issues
+[Github](https://github.com/ss14Starlight/space-station-14/wiki/Github) - Description of working with Github, how to make PR , what licenses are available, criteries for making PR or Issues
