@@ -43,6 +43,19 @@ To illustrate, I'm a developer, my Ckey: Rinary, I'm adding crawl mechanics. I'm
  - Explanation: Prototypes of objects, mobs and structures should be in their Entities/objects, mobs and structures folders respectively
 3. Common sense, we would like to point out that this paragraph is added here to note that PR's made for the sake of “fun” will be rejected or considered with the same intention. Your PR should be designed seriously and make changes that are really necessary for the project you are doing the PR for.
 
+# Issues
+
+Issues - act as tickets where you can suggest something new or submit a bug related to the project. Issues also have rules and criteria, this article will describe the criteria for filling out an Issue by example.
+
+## how to get the Issue right?
+
+As with PR, Issues have comments. Read them to understand the point of each item:
+
+1. Title - As with PR, the title should be short and clearly describe the issue. For example: AI actions missing
+2. Description - Unlike the PR description, it is best to make this description as detailed and clear as possible. This means that the more clearly you explain the problem, the faster it will be solved.
+3. Reproduction - an important point, supplementing the description, added so that Mainainter can immediately see how to repeat the problem.
+4. Media - as in the case with PR, complements the description, in Issues any video and screenshots are much more important than in PR, because in PR you can always see the changes by copying them to your local Repo. It would also be useful to leave logs or errors.
+
 # Licences
 
 ## About 
