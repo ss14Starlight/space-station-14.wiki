@@ -1,0 +1,1 @@
+This wiki is created solely for the sake of assisting in the development of SS14 projects, it is created by amateurs and contains nothing new for experts. We are not trying to offend anyone.
